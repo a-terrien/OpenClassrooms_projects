@@ -4,3 +4,6 @@
 [submodule "MDS-DATA-3/DS_Master_project_3"]
 	path = MDS-DATA-3/DS_Master_project_3
 	url = https://github.com/a-terrien/DS_Master_project_3.git
+[submodule "MDS-DATA-4/DS_Master_project_4"]
+	path = MDS-DATA-4/DS_Master_project_4
+	url = https://github.com/a-terrien/DS_Master_project_4.git
