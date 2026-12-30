@@ -10,3 +10,6 @@
 [submodule "MDS-DATA-5/DS_Master_project_5"]
 	path = MDS-DATA-5/DS_Master_project_5
 	url = https://github.com/a-terrien/DS_Master_project_5.git
+[submodule "MDS-DATA-7/credit-scoring-dashboard"]
+	path = MDS-DATA-7/credit-scoring-dashboard
+	url = https://github.com/a-terrien/credit-scoring-dashboard.git
