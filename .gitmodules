@@ -16,3 +16,6 @@
 [submodule "MDS-DATA-6/DS_Master_project_6"]
 	path = MDS-DATA-6/DS_Master_project_6
 	url = https://github.com/a-terrien/DS_Master_project_6.git
+[submodule "MDS-DATA-8/DS_Master_project_8"]
+	path = MDS-DATA-8/DS_Master_project_8
+	url = https://github.com/a-terrien/DS_Master_project_8.git
